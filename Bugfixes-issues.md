@@ -1,3 +1,7 @@
+> ### Notes with [FIXED] or [ADDED] tags are already included in the current GitHub release
+***
+
+
 **[Game]**
 * _Invalid layer behavior found: what?_ Crash in editor when you save 
 * [FIXED] Path for Hold with Snake effect
