@@ -1,0 +1,18 @@
+**[Game]**
+* _Invalid layer behavior found: what?_ Crash in editor when you save 
+* [FIXED] Path for Hold with Snake effect
+* [ADDED] Profiles are now compressed
+* [FIXED] Issue with Cache for WM Multimedia
+
+**[WorldMax]**
+* [FIXED] Double missplaced in Rootinia - Suddenly Appear
+* [FIXED] Goal in Cromiston - Night Air 2
+* [FIXED] Goal in Cromiston - GS Frost
+* [FIXED] Goal in Caelum - Breaking Waist
+* [FIXED] Goal in WestPalZ - X
+* [ADDED] Pyramid now requires Castle2 or Mir to unlock
+* [FIXED] Mission description in Barharn - Cloud
+* [FIXED] Goal in Dream's Kyma - Portfolio
+* [FIXED] Goals with W and G conditions
+* [FIXED] Goal in Mirtain - Dead End 
+
