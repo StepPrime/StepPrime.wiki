@@ -3,6 +3,8 @@
 * [FIXED] Path for Hold with Snake effect
 * [ADDED] Profiles are now compressed
 * [FIXED] Issue with Cache for WM Multimedia
+* [ADDED] Profiles can be set as default now
+* [FIXED] Crash on SelectMusic Scroll
 
 **[WorldMax]**
 * [FIXED] Double missplaced in Rootinia - Suddenly Appear
