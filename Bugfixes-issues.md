@@ -23,5 +23,5 @@
 * **[FIXED]** Goals with W and G conditions
 * **[FIXED]** Goal in Mirtain - Dead End 
 * **[FIXED]** Issue with Hidden steps for Phantomia - Vanish 4
-* **Cryomiston - Crystal E error with mods
+* Cryomiston - Crystal E error with mods
 
