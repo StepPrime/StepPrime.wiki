@@ -25,4 +25,4 @@
 * **[FIXED]** Goal in Mirtain - Dead End 
 * **[FIXED]** Issue with Hidden steps for Phantomia - Vanish 4
 * Cryomiston - Crystal E error with mods
-
+* Goal in Ladania - Freemare
