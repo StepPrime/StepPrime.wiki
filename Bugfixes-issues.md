@@ -22,4 +22,5 @@
 * **[FIXED]** Goal in Dream's Kyma - Portfolio
 * **[FIXED]** Goals with W and G conditions
 * **[FIXED]** Goal in Mirtain - Dead End 
+* **[FIXED]** Issue with Hidden steps for Phantomia - Vanish 4
 
