@@ -4,7 +4,7 @@
 
 **[Game]**
 * Allow AV to go below 300
-* _Invalid layer behavior found: what?_ Crash in editor when you save 
+* **[FIXED]** _Invalid layer behavior found: what?_ Crash in editor when you save 
 * **[FIXED]** Path for Hold with Snake effect
 * **[ADDED]** Profiles are now compressed
 * **[FIXED]** Issue with Cache for WM Multimedia
