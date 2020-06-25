@@ -4,6 +4,7 @@
 
 **[Game]**
 * Allow AV to go below 300
+* Graphic error in longnote in Rebirth Noteskin
 * **[FIXED]** _Invalid layer behavior found: what?_ Crash in editor when you save 
 * **[FIXED]** Path for Hold with Snake effect
 * **[ADDED]** Profiles are now compressed
@@ -11,6 +12,7 @@
 * **[ADDED]** Profiles can be set as default now
 * **[FIXED]** Crash on SelectMusic Scroll
 * **[FIXED]** SelectMusic scroll keeps changing songs until you press the key again
+
 
 **[WorldMax]**
 * **[FIXED]** Double missplaced in Rootinia - Suddenly Appear
