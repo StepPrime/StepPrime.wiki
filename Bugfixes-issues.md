@@ -30,3 +30,4 @@
 * Goal in Ladania - Freemare
 * Better item chance for WorldMax
 * Better way to store goals
+* Goal in People Didn't Know Love
