@@ -27,8 +27,8 @@
 * **[FIXED]** Goals with W and G conditions
 * **[FIXED]** Goal in Mirtain - Dead End 
 * **[FIXED]** Issue with Hidden steps for Phantomia - Vanish 4
-* Cryomiston - Crystal E error with mods
-* Goal in Ladania - Freemare
-* Better item chance for WorldMax
+* **[FIXED]** Cryomiston - Crystal E error with mods
+* **[FIXED]** Goal in Ladania - Freemare
+* **[FIXED]** Better item chance for WorldMax
 * Better way to store goals
-* Goal in People Didn't Know Love
+* **[FIXED]** Goal in People Didn't Know Love
