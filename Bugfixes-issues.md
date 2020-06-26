@@ -7,6 +7,7 @@
 * Faster scroll for DC effect
 * Graphic error in longnote in Rebirth Noteskin
 * Vanish effect after receptor for NXMODE
+* Weird issue with RandomStep command
 * **[FIXED]** The game freezes after a period of time
 * **[FIXED]** _Invalid layer behavior found: what?_ Crash in editor when you save 
 * **[FIXED]** Path for Hold with Snake effect
