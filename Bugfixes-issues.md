@@ -5,6 +5,7 @@
 **[Game]**
 * Allow AV to go below 300
 * Graphic error in longnote in Rebirth Noteskin
+* **[FIXED]** The game freezes after a period of time
 * **[FIXED]** _Invalid layer behavior found: what?_ Crash in editor when you save 
 * **[FIXED]** Path for Hold with Snake effect
 * **[ADDED]** Profiles are now compressed
