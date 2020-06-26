@@ -4,6 +4,7 @@
 
 **[Game]**
 * Allow AV to go below 300
+* Faster scroll for DC effect
 * Graphic error in longnote in Rebirth Noteskin
 * Vanish effect after receptor for NXMODE
 * **[FIXED]** The game freezes after a period of time
