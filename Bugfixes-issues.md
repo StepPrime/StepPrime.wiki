@@ -28,3 +28,5 @@
 * **[FIXED]** Issue with Hidden steps for Phantomia - Vanish 4
 * Cryomiston - Crystal E error with mods
 * Goal in Ladania - Freemare
+* Better item chance for WorldMax
+* Better way to store goals
