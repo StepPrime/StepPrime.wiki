@@ -4,10 +4,10 @@
 
 **[Game]**
 * Allow AV to go below 300
-* Faster scroll for DC effect
-* Graphic error in longnote in Rebirth Noteskin
-* Vanish effect after receptor for NXMODE
-* Weird issue with RandomStep command
+* **[FIXED]** Faster scroll for DC effect
+* **[FIXED]** Graphic error in longnote in Rebirth Noteskin
+* **[FIXED]** Vanish effect after receptor for NXMODE
+* **[FIXED]** Weird issue with RandomStep command
 * **[FIXED]** The game freezes after a period of time
 * **[FIXED]** _Invalid layer behavior found: what?_ Crash in editor when you save 
 * **[FIXED]** Path for Hold with Snake effect
@@ -33,5 +33,7 @@
 * **[FIXED]** Cryomiston - Crystal E error with mods
 * **[FIXED]** Goal in Ladania - Freemare
 * **[FIXED]** Better item chance for WorldMax
-* Better way to store goals
+* **[FIXED]** Better way to store goals
 * **[FIXED]** Goal in People Didn't Know Love
+* **[ADDED]** WorldMax is now on SP, EN and PT
+* **[ADDED]** WT Missions for WorldMax
