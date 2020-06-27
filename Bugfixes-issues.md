@@ -35,5 +35,6 @@
 * **[FIXED]** Better item chance for WorldMax
 * **[FIXED]** Better way to store goals
 * **[FIXED]** Goal in People Didn't Know Love
+* **[FIXED]** BGAOFF for * Cryomiston - Bykk
 * **[ADDED]** WorldMax is now on SP, EN and PT
 * **[ADDED]** WT Missions for WorldMax
