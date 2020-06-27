@@ -38,3 +38,4 @@
 * **[FIXED]** BGAOFF for * Cryomiston - Bykk
 * **[ADDED]** WorldMax is now on SP, EN and PT
 * **[ADDED]** WT Missions for WorldMax
+* **[FIXED]** Better FPS for WM Map
