@@ -16,7 +16,9 @@
 * **[ADDED]** Profiles can be set as default now
 * **[FIXED]** Crash on SelectMusic Scroll
 * **[FIXED]** SelectMusic scroll keeps changing songs until you press the key again
-
+* **[ADDED]** PT Language
+* **[FIXED]** Emulated PIU Lifebar
+* **[FIXED]** Issue with MusicTrain labels
 
 **[WorldMax]**
 * **[FIXED]** Double missplaced in Rootinia - Suddenly Appear
