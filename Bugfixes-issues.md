@@ -17,7 +17,7 @@
 * **[FIXED]** Crash on SelectMusic Scroll
 * **[FIXED]** SelectMusic scroll keeps changing songs until you press the key again
 * **[ADDED]** PT Language
-* **[FIXED]** Emulated PIU Lifebar
+* **[ADDED]** PIU Lifebar
 * **[FIXED]** Issue with MusicTrain labels
 
 **[WorldMax]**
