@@ -16,6 +16,7 @@
 
 ***
 OLD NOTES
+
 **[Game]**
 * Allow AV to go below 300
 * **[FIXED]** Faster scroll for DC effect
